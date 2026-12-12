@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>KnmH</Name>
+    <Assembly>KnmH\KnmH.dll</Assembly>
+    <AddInId>D733C079-5688-4CDB-B7D3-A6711F215927</AddInId>
+    <FullClassName>KnmH.App</FullClassName>
+    <VendorId>ACT</VendorId>
+    <VendorDescription>ACT structural team</VendorDescription>
+  </AddIn>
+</RevitAddIns>

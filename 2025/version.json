@@ -1,0 +1,5 @@
+{
+    "Version":  "1.2.14",
+    "Date":  "2026-12-12 12:17",
+    "Notes":  "Corbel Detail (Layout panel): lay out the 2D corbel details from the corbel schedule in a legend and put it on a sheet. Update: KnmH now also gets new versions from GitHub (KnmH-83/KnmH-Releases), so computers without ACC update too."
+}
