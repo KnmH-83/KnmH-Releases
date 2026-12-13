@@ -1,5 +1,5 @@
 {
-    "Version":  "1.2.15",
-    "Date":  "2026-12-13 14:12",
-    "Notes":  "Auto Dimension: columns and foundations in plans (face - grid - face), kept clear of tags, grid strings, neighbouring elements and other dimensions; overall size string where there is room. Quantity Takeoff: BOQ export, Vietnam norms or international (NRM2 style), with editable mapping rules, take-off working per element (sizes, grid, element id) and a checks sheet; concrete split by material (precast / topping). Corbel Detail: details missing from the schedule shown in red."
+    "Version":  "1.2.16",
+    "Date":  "2026-12-13 14:22",
+    "Notes":  "Quantity Takeoff: BOQ standard and its rules at the top of the options; stairs counted on their base level, elements without a level placed by height; piles on their own summary line with no formwork."
 }
