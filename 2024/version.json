@@ -1,5 +1,5 @@
 {
-    "Version":  "1.2.14",
-    "Date":  "2026-12-12 12:17",
-    "Notes":  "Corbel Detail (Layout panel): lay out the 2D corbel details from the corbel schedule in a legend and put it on a sheet. Update: KnmH now also gets new versions from GitHub (KnmH-83/KnmH-Releases), so computers without ACC update too."
+    "Version":  "1.2.15",
+    "Date":  "2026-12-13 14:12",
+    "Notes":  "Auto Dimension: columns and foundations in plans (face - grid - face), kept clear of tags, grid strings, neighbouring elements and other dimensions; overall size string where there is room. Quantity Takeoff: BOQ export, Vietnam norms or international (NRM2 style), with editable mapping rules, take-off working per element (sizes, grid, element id) and a checks sheet; concrete split by material (precast / topping). Corbel Detail: details missing from the schedule shown in red."
 }
